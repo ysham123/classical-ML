@@ -1,21 +1,28 @@
-# Classical machine learning
+<div align="center">
 
-Four end-to-end machine learning projects, plus the algorithms behind them implemented
-from scratch in NumPy and checked against the library versions.
+# Classical Machine Learning
 
-The first three are built with scikit-learn, worked from *Machine Learning with PyTorch
-and Scikit-Learn* (Raschka, Liu and Mirjalili), chapters 2 to 11. The fourth extends past
-the book into time series analysis and stochastic modeling, worked with statsmodels and
-simulations checked against closed-form theory. Each project runs from raw data to a
-single held-out evaluation, writes its figures to `outputs/`, and returns every number it
-measured, so the tables below are generated rather than typed by hand.
+**Four end-to-end ML & time-series projects, plus core algorithms implemented from scratch in NumPy.**
+
+[![CI](https://github.com/ysham123/classical-ML/actions/workflows/ci.yml/badge.svg)](https://github.com/ysham123/classical-ML/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/Python-3.11%2B-0F172A?style=flat-square&logo=python&logoColor=38BDF8)
+![scikit-learn](https://img.shields.io/badge/scikit--learn_%2B_NumPy-From_Scratch-0F172A?style=flat-square&logo=scikitlearn&logoColor=F7931E)
+[![License: MIT](https://img.shields.io/badge/license-MIT-0F172A?style=flat-square)](LICENSE)
+
+[Diagnosis](#1-diagnosing-breast-cancer) · [Sentiment](#2-sentiment-on-50000-movie-reviews) · [Housing](#3-predicting-house-prices) · [Time series](#4-time-series-analysis-and-stochastic-modeling) · [From scratch](#algorithms-implemented-from-scratch) · [Reproducing](#reproducing)
+
+</div>
+
+---
+
+The first three projects are built with `scikit-learn` (worked from *Machine Learning with PyTorch and Scikit-Learn*, chapters 2–11). The fourth extends into time series analysis and stochastic modeling with `statsmodels` and simulations checked against closed-form theory. Each project runs from raw data to a single held-out evaluation, writes its figures to `outputs/`, and returns every measured number directly.
 
 | Project | Problem | Data | Headline result | Runtime |
 | --- | --- | --- | --- | --- |
-| [`diagnosis`](#1-diagnosing-breast-cancer) | Binary classification | 569 biopsies, 30 features | 0.998 ROC AUC, 2 missed malignancies in 114 cases | 35s |
-| [`sentiment`](#2-sentiment-on-50000-movie-reviews) | Text classification | 50,000 IMDb reviews | 0.899 test accuracy, 0.962 ROC AUC | 4m 14s |
-| [`housing`](#3-predicting-house-prices) | Regression | 2,929 house sales | 0.856 test R2, up from 0.752 for a linear fit | 4s |
-| [`timeseries`](#4-time-series-analysis-and-stochastic-modeling) | Forecasting and stochastic simulation | 526 months of Mauna Loa CO2, plus simulated processes | SARIMA 0.35 ppm test MAE (vs 1.88 for a seasonal-naive baseline) | 3s |
+| [`diagnosis`](#1-diagnosing-breast-cancer) | Binary classification | 569 biopsies, 30 features | **0.998 ROC AUC**, 2 missed malignancies in 114 cases | 35s |
+| [`sentiment`](#2-sentiment-on-50000-movie-reviews) | Text classification | 50,000 IMDb reviews | **0.899 test accuracy**, 0.962 ROC AUC | 4m 14s |
+| [`housing`](#3-predicting-house-prices) | Regression | 2,929 house sales | **0.856 test R²**, up from 0.752 for linear fit | 4s |
+| [`timeseries`](#4-time-series-analysis-and-stochastic-modeling) | Forecasting & stochastic sim | 526 months Mauna Loa CO₂ + sims | **SARIMA 0.35 ppm test MAE** (vs 1.88 seasonal-naive) | 3s |
 
 ```bash
 git clone https://github.com/ysham123/classical-ML.git
